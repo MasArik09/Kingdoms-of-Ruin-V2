@@ -1,0 +1,95 @@
+{
+  "version": 1,
+  "buildings": [
+    {
+      "id": "rift_gate",
+      "name": "Rift Gate",
+      "kind": "plot",
+      "prebuilt": false,
+      "maxLevel": 2,
+      "description": "Channels sanctuary embers to stabilize portals into deeper wings of the Shattered Crypt.",
+      "levels": [
+        {
+          "level": 1,
+          "cost": { "timber": 4, "ruin_stone": 4 },
+          "effects": { "restoresVitals": true, "opensDungeonPortal": true }
+        },
+        {
+          "level": 2,
+          "cost": { "timber": 8, "ruin_stone": 8, "iron_shard": 4 },
+          "effects": { "restoresVitals": true, "opensDungeonPortal": true }
+        }
+      ]
+    },
+    {
+      "id": "workbench",
+      "name": "Workbench",
+      "kind": "plot",
+      "prebuilt": false,
+      "maxLevel": 2,
+      "description": "Forging bench enabling weapon reforging, gear crafting, and reinforced storage.",
+      "levels": [
+        {
+          "level": 1,
+          "cost": { "timber": 5 },
+          "effects": { "enablesCrafting": true, "enablesStorage": true }
+        },
+        {
+          "level": 2,
+          "cost": { "timber": 8, "ruin_stone": 4, "iron_shard": 2 },
+          "effects": { "enablesCrafting": true, "enablesStorage": true }
+        }
+      ]
+    },
+    {
+      "id": "lumber_mill",
+      "name": "Lumber Mill",
+      "kind": "plot",
+      "prebuilt": false,
+      "maxLevel": 3,
+      "description": "Yields passive Timber supplies whenever a dungeon run concludes.",
+      "levels": [
+        {
+          "level": 1,
+          "cost": { "timber": 6, "ruin_stone": 4 },
+          "effects": { "timberPerRun": 3 }
+        },
+        {
+          "level": 2,
+          "cost": { "timber": 12, "ruin_stone": 8, "iron_shard": 3 },
+          "effects": { "timberPerRun": 6 }
+        },
+        {
+          "level": 3,
+          "cost": { "timber": 20, "ruin_stone": 14, "iron_shard": 8 },
+          "effects": { "timberPerRun": 10 }
+        }
+      ]
+    },
+    {
+      "id": "herb_garden",
+      "name": "Herb Garden",
+      "kind": "plot",
+      "prebuilt": false,
+      "maxLevel": 3,
+      "description": "Cultivates Ashen Herb between runs and strengthens maximum vitality.",
+      "levels": [
+        {
+          "level": 1,
+          "cost": { "timber": 5, "ruin_stone": 5, "ashen_herb": 2 },
+          "effects": { "ashenHerbPerRun": 2, "maxHpBonus": 10 }
+        },
+        {
+          "level": 2,
+          "cost": { "timber": 10, "ruin_stone": 10, "ashen_herb": 5 },
+          "effects": { "ashenHerbPerRun": 4, "maxHpBonus": 20 }
+        },
+        {
+          "level": 3,
+          "cost": { "timber": 16, "ruin_stone": 16, "ashen_herb": 10 },
+          "effects": { "ashenHerbPerRun": 7, "maxHpBonus": 35 }
+        }
+      ]
+    }
+  ]
+}

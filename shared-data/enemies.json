@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "enemies": [
+    {
+      "id": "crypt_stalker",
+      "name": "Crypt Stalker",
+      "archetype": "melee_rusher",
+      "maxHp": 45,
+      "damage": 12,
+      "moveSpeed": 4.2,
+      "aggroRadius": 9.0,
+      "attackRange": 2.2,
+      "telegraphDurationMs": 450,
+      "lungeSpeed": 9.5,
+      "xpReward": 25,
+      "lootTable": [
+        { "itemId": "ruin_stone", "minQty": 1, "maxQty": 2, "chance": 0.7 },
+        { "itemId": "iron_shard", "minQty": 1, "maxQty": 1, "chance": 0.45 }
+      ]
+    },
+    {
+      "id": "ash_acolyte",
+      "name": "Ash Acolyte",
+      "archetype": "ranged_caster",
+      "maxHp": 36,
+      "damage": 14,
+      "moveSpeed": 2.8,
+      "aggroRadius": 11.0,
+      "preferredRange": 6.5,
+      "attackRange": 9.5,
+      "telegraphDurationMs": 700,
+      "projectileSpeed": 7.5,
+      "xpReward": 35,
+      "lootTable": [
+        { "itemId": "ashen_herb", "minQty": 1, "maxQty": 2, "chance": 0.65 },
+        { "itemId": "timber", "minQty": 1, "maxQty": 2, "chance": 0.5 }
+      ]
+    }
+  ]
+}

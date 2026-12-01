@@ -1,0 +1,110 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "id": "timber",
+      "name": "Timber",
+      "category": "material",
+      "stackable": true,
+      "maxStack": 999,
+      "description": "Seasoned beams salvaged from shattered sanctuary walls."
+    },
+    {
+      "id": "ruin_stone",
+      "name": "Ruin Stone",
+      "category": "material",
+      "stackable": true,
+      "maxStack": 999,
+      "description": "Cold basalt blocks cut before The Shattering."
+    },
+    {
+      "id": "iron_shard",
+      "name": "Iron Shard",
+      "category": "material",
+      "stackable": true,
+      "maxStack": 999,
+      "description": "Jagged fragments of forged crypt metalwork."
+    },
+    {
+      "id": "ashen_herb",
+      "name": "Ashen Herb",
+      "category": "material",
+      "stackable": true,
+      "maxStack": 999,
+      "description": "Bitter pale moss used to brew restorative salves."
+    },
+    {
+      "id": "rusty_sword",
+      "name": "Rusty Sword",
+      "category": "weapon",
+      "slot": "weapon",
+      "stackable": false,
+      "maxStack": 1,
+      "description": "A notched iron blade still serviceable in a desperate fight.",
+      "stats": {
+        "attackPower": 8
+      }
+    },
+    {
+      "id": "iron_blade",
+      "name": "Iron Blade",
+      "category": "weapon",
+      "slot": "weapon",
+      "stackable": false,
+      "maxStack": 1,
+      "description": "Re-forged steel balanced for swift three-step strikes.",
+      "stats": {
+        "attackPower": 15
+      },
+      "recipe": {
+        "stationId": "workbench",
+        "stationLevel": 1,
+        "outputQty": 1,
+        "ingredients": {
+          "rusty_sword": 1
+        }
+      }
+    },
+    {
+      "id": "traveler_cloak",
+      "name": "Traveler Cloak",
+      "category": "armor",
+      "slot": "armor",
+      "stackable": false,
+      "maxStack": 1,
+      "description": "Reinforced wool mantle stitched against crypt damp and claws.",
+      "stats": {
+        "defense": 5,
+        "maxHpBonus": 15
+      },
+      "recipe": {
+        "stationId": "workbench",
+        "stationLevel": 1,
+        "outputQty": 1,
+        "ingredients": {
+          "timber": 4,
+          "iron_shard": 2
+        }
+      }
+    },
+    {
+      "id": "healing_salve",
+      "name": "Healing Salve",
+      "category": "consumable",
+      "stackable": true,
+      "maxStack": 10,
+      "description": "Warm herbal poultice that seals wounds mid-delve.",
+      "stats": {
+        "healAmount": 45
+      },
+      "recipe": {
+        "stationId": "workbench",
+        "stationLevel": 1,
+        "outputQty": 1,
+        "ingredients": {
+          "ashen_herb": 2
+        }
+      }
+    }
+  ]
+}

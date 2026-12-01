@@ -1,0 +1,12 @@
+.git
+.env
+.env.local
+**/node_modules
+apps/client/dist
+bin
+*.exe
+coverage.out
+*.log
+.DS_Store
+Thumbs.db
+docs

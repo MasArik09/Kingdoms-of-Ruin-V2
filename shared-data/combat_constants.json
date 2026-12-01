@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "simulationHz": 60,
+  "baseStats": {
+    "vitality": 10,
+    "strength": 10,
+    "agility": 10
+  },
+  "derivedFormulas": {
+    "baseMaxHp": 60,
+    "hpPerVitality": 6,
+    "baseMaxStamina": 60,
+    "staminaPerAgility": 4,
+    "baseAttackPower": 4,
+    "attackPerStrength": 1.5,
+    "baseDefense": 2,
+    "defensePerVitality": 0.5,
+    "baseMoveSpeed": 4.5,
+    "moveSpeedPerAgility": 0.08
+  },
+  "meleeCombo": {
+    "maxSteps": 3,
+    "arcDegrees": 110,
+    "range": 1.8,
+    "damageMultipliers": [1.0, 1.15, 1.4],
+    "hitStopMs": 50
+  },
+  "dash": {
+    "staminaCost": 22,
+    "durationMs": 180,
+    "iFramesMs": 200,
+    "cooldownMs": 450,
+    "speedMultiplier": 2.6
+  },
+  "deathPenalty": {
+    "materialRetentionRatio": 0.25,
+    "keepEquippedGear": true
+  }
+}
